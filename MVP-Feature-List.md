@@ -15,5 +15,5 @@
 * Logged in users can edit their own comments.
 * Logged in users can delete their own comments.
 
-## User Page
+## User Profile Page
 * Logged in users can edit their profile
