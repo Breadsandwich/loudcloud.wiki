@@ -1,4 +1,3 @@
-![](<iframe width="560" height="315" src='https://dbdiagram.io/embed/61fddab185022f4ee540c713'> </iframe>)
 
 
 ## Users
@@ -18,3 +17,19 @@
 | albumId | integer | not null |
 | url | varchar | not null |
 | title | varchar | not null |
+
+## comments 
+| column name | datatype | details   |
+| ----------- | -------- | -------   |
+| id | integer | primary key, not null |
+| userId | integer | not null |
+| songId | integer | not null |
+| body | text | not null |
+
+## albums
+| column name | datatype | details   |
+| ----------- | -------- | -------   |
+| id | integer | primary key, not null |
+| userId | integer | not null |
+| title | varchar | not null |
+| imageUrl | varchar | not null |
