@@ -20,17 +20,6 @@
 
 * `userId` references Users table.
 
-## Comments 
-| column name | datatype | details   |
-| ----------- | -------- | -------   |
-| id | integer | primary key, not null |
-| userId | integer | not null |
-| songId | integer | not null |
-| body | text | not null |
-
-* `userId` references Users table.
-* `songId` references Songs table.
-
 ## Profile
 | column name | datatype | details   |
 | ----------- | -------- | -------   |
@@ -42,3 +31,15 @@
 | bio | text | not null |
 
 * `userId` references Users table.
+
+## Comments 
+| column name | datatype | details   |
+| ----------- | -------- | -------   |
+| id | integer | primary key, not null |
+| userId | integer | not null |
+| songId | integer | not null |
+| body | text | not null |
+
+* `userId` references Users table.
+* `songId` references Songs table.
+
