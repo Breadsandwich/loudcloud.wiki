@@ -14,7 +14,8 @@
 | ----------- | -------- | -------   |
 | id | integer| primary key, not null|
 | userId | integer | not null |
-| songurl | varchar | not null |
+| songUrl | varchar | not null |
+| imageUrl | varchar | not null |
 | title | varchar | not null |
 
 * `userId` references Users table.
